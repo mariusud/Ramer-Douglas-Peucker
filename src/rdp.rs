@@ -1,6 +1,5 @@
  use geo::{Line, Point};
-// use geo::algorithm::Euclidean;
-use geo::{Distance, Euclidean}; // <- new imports, replaces EuclideanDistance
+use geo::{Distance, Euclidean};
 
 fn distance(point: (f64, f64), line: &Line<f64>) -> f64 {
     let p = Point::from(point);

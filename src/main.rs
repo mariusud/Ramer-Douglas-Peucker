@@ -43,9 +43,7 @@ fn draw(df: &DataFrame, out: &str, epsilon: f64) -> PolarsResult<()> {
     // ---- Counts for caption
     let raw_n = pts.len();
     let simp_n = simplified.len();
-    let reduction = if raw_n > 0 {
-        100.0 * (1.0 - (simp_n as f64 / raw_n as f64))
-    } else { 0.0 };
+
 
     // ---- Draw to SVG
     let root = SVGBackend::new(out, (1000, 700)).into_drawing_area();
